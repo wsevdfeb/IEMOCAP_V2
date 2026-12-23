@@ -10,7 +10,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe verify.py
 ```
-verify.py 只需已附的分數檔，按簡報中的固定權重驗算五種方法，不需要音檔和模型。若要從原始資料重跑，先備份 main_results，再執行
+verify.py 
 ```powershell
 .\.venv\Scripts\python.exe rerun.py
 ```
