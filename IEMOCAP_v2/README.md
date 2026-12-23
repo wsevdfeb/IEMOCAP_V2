@@ -1,8 +1,6 @@
 # IEMOCAP 四類情緒辨識 v2
 本次實驗結果在 main_results/summary.csv。Fusion 是含 Qwen 的三模型融合，WithoutLLM 是雙模型。baseline 為原版實驗存檔。predictions.csv 含每句的真實類別與預測，*_matrix.csv 的列是真值、欄為預測。ang 生氣、hap 快樂（含興奮）、sad 悲傷、neu 中性。
 
-## Windows 使用
-請先解壓縮。若先前已完成舊版解壓，可將 IEMOCAP_v2 放在 Downloads，與 IEMOCAP_Project 並列。程式會尋找本層、上層或旁邊 IEMOCAP_Project 內的 IEMOCAP_full_release。需要 Session1 至 Session5 的 sentences/wav、dialog/EmoEvaluation 及 dialog/transcriptions。沒有收錄原始資料或模型。
 
 在本資料夾的檔案總管網址列輸入 powershell，使用 Python 3.12 執行以下指令。
 ```powershell
